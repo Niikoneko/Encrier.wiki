@@ -1,0 +1,1 @@
+Cette section explique l'aspect technique de l'application pour permettre de construire le projet de votre côté à partir des sources.
